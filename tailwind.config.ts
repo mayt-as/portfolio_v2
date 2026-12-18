@@ -1,33 +1,25 @@
 import type { Config } from 'tailwindcss';
 
 const config: Config = {
-  darkMode: 'class',
   content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './content/**/*.{ts,tsx}'],
   theme: {
     extend: {
       colors: {
-        bg: '#0a0a0a',
-        surface: '#111113',
-        border: '#232326',
-        ink: '#ededed',
-        muted: '#8a8a8f',
-        accent: '#7cf2c0',
+        // Field Manual palette: paper, ink, one signal colour. No gradients.
+        bg: '#f3efe6',
+        surface: '#faf7f0',
+        border: '#d8d2c4',
+        ink: '#171512',
+        muted: '#5d594f',
+        accent: '#d9480f',
       },
       fontFamily: {
         sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
         mono: ['var(--font-mono)', 'ui-monospace', 'monospace'],
+        display: ['var(--font-display)', 'Georgia', 'serif'],
       },
       maxWidth: {
-        content: '46rem',
-      },
-      keyframes: {
-        'fade-up': {
-          from: { opacity: '0', transform: 'translateY(10px)' },
-          to: { opacity: '1', transform: 'translateY(0)' },
-        },
-      },
-      animation: {
-        'fade-up': 'fade-up 0.6s ease-out both',
+        content: '72rem',
       },
     },
   },

@@ -35,6 +35,8 @@ export type SiteConfig = {
   careerStartDate?: string;
   /** Path inside /public, e.g. "/satyam_avatar.png". Leave empty to hide. */
   avatar?: string;
+  /** Operator-plate portrait for the hero, path inside /public. Leave empty to hide. */
+  photo?: string;
   /** Path inside /public, e.g. "/Satyam_Pandey_Resume.pdf". Leave empty to hide. */
   resume?: string;
   socials: Link[];
@@ -86,12 +88,19 @@ export type Project = {
   name: string;
   description: string;
   period?: string;
-  /** Rendered as small monospace chips. */
   stack?: string[];
   links?: Link[];
   /** Short outcome line, e.g. "240x faster report turnaround". */
   impact?: string;
   featured?: boolean;
+  /** Deployment-dossier fields (Field Manual layout). All optional. */
+  code?: string;
+  problem?: string;
+  constraint?: string;
+  shipped?: string;
+  evidence?: string;
+  /** Which annotated diagram / interactive piece renders inside the dossier. */
+  diagram?: 'gateway-trace' | 'rfq-pipeline';
 };
 
 export type ProjectsContent = {

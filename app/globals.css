@@ -8,18 +8,33 @@
   }
 
   body {
+    overflow-x: clip;
     background-color: theme('colors.bg');
     color: theme('colors.ink');
+    /* Faint ruled-paper lines, like a field manual page. */
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 31px,
+      rgba(23, 21, 18, 0.035) 31px,
+      rgba(23, 21, 18, 0.035) 32px
+    );
   }
 
   ::selection {
-    background: rgba(124, 242, 192, 0.25);
-    color: #fff;
+    background: rgba(217, 72, 15, 0.22);
+    color: theme('colors.ink');
   }
 
   :focus-visible {
     outline: 2px solid theme('colors.accent');
     outline-offset: 3px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
   }
 }
 
@@ -33,5 +48,37 @@
   }
   .link-underline:hover {
     background-size: 100% 1px;
+  }
+
+  /* Engineering-drawing dimension line: rule with end ticks. */
+  .dimension-line {
+    position: relative;
+    height: 1px;
+    background: theme('colors.ink');
+  }
+  .dimension-line::before,
+  .dimension-line::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    width: 1px;
+    height: 9px;
+    background: theme('colors.ink');
+  }
+  .dimension-line::before {
+    left: 0;
+  }
+  .dimension-line::after {
+    right: 0;
+  }
+}
+
+@media print {
+  body {
+    background-image: none;
+  }
+  header,
+  footer {
+    display: none;
   }
 }
