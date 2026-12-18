@@ -120,6 +120,29 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </p>
             </Reveal>
 
+            <Reveal delay={0.3} className="mt-8">
+              <nav aria-label="Sheet index" className="border-t-2 border-ink">
+                <p className="flex items-center justify-between pt-2.5 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+                  <span>Index of sheets</span>
+                  <span className="text-accent">Continue below ↓</span>
+                </p>
+                <ul className="mt-2 grid grid-cols-4 divide-x divide-border border-y border-border">
+                  {[
+                    ['01', 'Overview', '#about'],
+                    ['02', 'Dossiers', '#work'],
+                    ['03', 'Service log', '#experience'],
+                    ['04', 'Toolkit', '#skills'],
+                  ].map(([no, label, href]) => (
+                    <li key={href}>
+                      <a href={href} className="block px-2.5 py-2 transition-colors hover:bg-surface">
+                        <span className="font-mono text-[0.65rem] tracking-[0.2em] text-accent">{no}</span>
+                        <span className="mt-0.5 block font-mono text-[0.7rem] uppercase tracking-wide text-ink">{label}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            </Reveal>
           </div>
 
           <Reveal delay={0.15}>
@@ -166,67 +189,37 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               )}
 
               <aside className="border-2 border-ink bg-surface">
-              <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
-                <h2 className="font-mono text-xs uppercase tracking-[0.25em]">Spec sheet</h2>
-                <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
-                  Rev. Dec 2026
+                <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
+                  <h2 className="font-mono text-xs uppercase tracking-[0.25em]">Spec sheet</h2>
+                  <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+                    Rev. Dec 2026
+                  </p>
+                </div>
+                <dl>
+                  {spec.map(([label, value]) => (
+                    <div
+                      key={label}
+                      className="grid grid-cols-[7.5rem_1fr] items-center gap-3 border-b border-border px-5 py-2 last:border-b-0"
+                    >
+                      <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
+                        {label}
+                      </dt>
+                      <dd className="text-sm font-medium text-ink">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] leading-relaxed text-muted">
+                  GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED OTHERWISE.
+                  2. FIGURES ARE AS EVIDENCED IN THE DOSSIERS.
                 </p>
-              </div>
-              <dl>
-                {spec.map(([label, value]) => (
-                  <div
-                    key={label}
-                    className="grid grid-cols-[7.5rem_1fr] items-center gap-3 border-b border-border px-5 py-2 last:border-b-0"
-                  >
-                    <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
-                      {label}
-                    </dt>
-                    <dd className="text-sm font-medium text-ink">{value}</dd>
-                  </div>
-                ))}
-              </dl>
-              <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] leading-relaxed text-muted">
-                GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED OTHERWISE.
-                2. FIGURES ARE AS EVIDENCED IN THE DOSSIERS.
-              </p>
               </aside>
             </div>
           </Reveal>
         </div>
 
-                <Reveal delay={0.3} className="mt-12">
-                  <nav aria-label="Sheet index" className="border-t-2 border-ink">
-                    <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
-                      <span>Index of sheets</span>
-                      <span className="text-accent">Continue below ↓</span>
-                    </p>
-                    <ul className="mt-3 grid grid-cols-4 divide-x divide-border border-y border-border">
-                      {[
-                        ['01', 'Overview', '#about'],
-                        ['02', 'Dossiers', '#work'],
-                        ['03', 'Service log', '#experience'],
-                        ['04', 'Toolkit', '#skills'],
-                      ].map(([no, label, href]) => (
-                        <li key={href}>
-                          <a
-                            href={href}
-                            className="block px-3 py-3 transition-colors hover:bg-surface"
-                          >
-                            <span className="font-mono text-[0.65rem] tracking-[0.2em] text-accent">
-                              {no}
-                            </span>
-                            <span className="mt-1 block font-mono text-xs uppercase tracking-wide text-ink">
-                              {label}
-                            </span>
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                    <p className="pt-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
-                      Deployment status — in production · Pune, hybrid · Rev. Dec 2026 △
-                    </p>
-                  </nav>
-                </Reveal>
+        <p className="mt-10 border-t border-border pt-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+          Deployment status — in production · Pune, hybrid · Rev. Dec 2026 △
+        </p>
       </div>
     </section>
   );
