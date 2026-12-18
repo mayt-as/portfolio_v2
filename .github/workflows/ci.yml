@@ -1,0 +1,41 @@
+# Pull-request checks only. This workflow never deploys.
+# Production deployment stays in nextjs.yml, which runs on push to main —
+# so merging a PR to main is what publishes to GitHub Pages. Merge only
+# after this check is green and the change has been previewed.
+name: CI
+
+on:
+  pull_request:
+    branches: ["main"]
+    
+permissions:
+  contents: read
+  
+concurrency:
+  group: ci-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+  
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build static export (same base path as production)
+        run: npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: /portfolio_v2
+ 
