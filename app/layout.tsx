@@ -41,10 +41,10 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // suppressHydrationWarning on <html>: browser extensions (e.g. Grammarly)
+  // inject attributes like __gcrremoteframetoken before hydration, which
+  // otherwise raises a false hydration-mismatch overlay.
   return (
-    {/* suppressHydrationWarning: browser extensions (e.g. Grammarly) inject
-        attributes like __gcrremoteframetoken onto <html> before hydration,
-        which otherwise raises a false hydration-mismatch overlay. */}
     <html
       lang="en"
       suppressHydrationWarning
