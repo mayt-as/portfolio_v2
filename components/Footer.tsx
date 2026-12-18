@@ -27,7 +27,9 @@ export default function Footer() {
         </dl>
 
         <div className="mt-6 flex flex-col gap-4 text-sm text-muted sm:flex-row sm:items-center sm:justify-between">
-          <p>
+          {/* Year is rendered at build time for the static export; suppress
+              the warning if a visitor hydrates across a New Year boundary. */}
+          <p suppressHydrationWarning>
             &copy; {new Date().getFullYear()} {site.name}
           </p>
           <div className="flex items-center gap-5">

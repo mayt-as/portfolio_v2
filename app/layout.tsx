@@ -42,7 +42,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${mono.variable} ${display.variable}`}>
+    {/* suppressHydrationWarning: browser extensions (e.g. Grammarly) inject
+        attributes like __gcrremoteframetoken onto <html> before hydration,
+        which otherwise raises a false hydration-mismatch overlay. */}
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${sans.variable} ${mono.variable} ${display.variable}`}
+    >
       <body className="bg-bg font-sans text-ink antialiased">{children}</body>
     </html>
   );
