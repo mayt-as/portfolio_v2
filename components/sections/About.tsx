@@ -2,35 +2,85 @@ import type { SectionProps } from '@/lib/types';
 import SectionShell from '../SectionShell';
 import Reveal from '../Reveal';
 
+/**
+ * Overview — About merged into one sheet: general notes on the left,
+ * an instrument panel of stamped figures on the right (Field Manual
+ * record sheet + Engineering Drawing callouts, same language as the
+ * deployment dossiers and service log).
+ */
 export default function About({ section }: SectionProps<'about'>) {
   const { paragraphs, stats } = section.content;
 
   return (
     <SectionShell id={section.id} title={section.title} description={section.description}>
-      <div className="max-w-3xl space-y-5">
-        {paragraphs.map((p, i) => (
-          <Reveal key={p}>
-            <p className={i === 0 ? 'text-lg leading-relaxed text-ink' : 'leading-relaxed text-muted'}>
-              {p}
+      <div className="grid gap-10 lg:grid-cols-[1fr_24rem]">
+        <div className="min-w-0">
+          <div className="space-y-5">
+            {paragraphs.map((p, i) => (
+              <Reveal key={p}>
+                <p className={i === 0 ? 'text-lg leading-relaxed text-ink' : 'leading-relaxed text-muted'}>
+                  <span
+                    aria-hidden="true"
+                    className="mr-3 inline-flex h-6 w-6 translate-y-1 items-center justify-center rounded-full border border-ink font-mono text-[0.65rem] text-ink"
+                  >
+                    {i + 1}
+                  </span>
+                  {p}
+                </p>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal delay={0.1}>
+            <div className="dimension-line mt-10 max-w-md" aria-hidden="true" />
+            <p className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+              Fig. 1A — general notes 1–{paragraphs.length} · Scale: NTS
+            </p>
+            <p className="mt-4 border-l-2 border-accent pl-4 font-mono text-xs leading-relaxed text-muted">
+              MARGIN NOTE: CURRENT POSTING — VISTEON, PUNE (HYBRID). PRIOR POSTING — MAQ
+              SOFTWARE, NOIDA. FULL RECORD IN THE SERVICE LOG, SHEET 03.
             </p>
           </Reveal>
-        ))}
-      </div>
+        </div>
 
-      {stats && stats.length > 0 && (
-        <Reveal delay={0.1}>
-          <dl className="mt-12 grid grid-cols-2 border-2 border-ink bg-surface lg:grid-cols-4">
-            {stats.map((stat) => (
-              <div key={stat.label} className="border-b border-r border-border px-5 py-5 last:border-r-0">
-                <dd className="font-display text-4xl font-semibold text-ink">{stat.value}</dd>
-                <dt className="mt-2 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
-                  {stat.label}
-                </dt>
+        {stats && stats.length > 0 && (
+          <Reveal delay={0.15}>
+            <aside className="border-2 border-ink bg-surface">
+              <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
+                <h3 className="font-mono text-xs uppercase tracking-[0.25em]">Instrument panel</h3>
+                <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-accent">
+                  △ Rev. Dec 2026
+                </p>
               </div>
-            ))}
-          </dl>
-        </Reveal>
-      )}
+              <dl className="grid grid-cols-2">
+                {stats.map((stat, i) => (
+                  <div
+                    key={stat.label}
+                    className="relative border-b border-r border-border px-5 py-5 [&:nth-child(2n)]:border-r-0 [&:nth-last-child(-n+2)]:border-b-0"
+                  >
+                    <span
+                      aria-hidden="true"
+                      className="absolute right-3 top-3 flex h-5 w-5 items-center justify-center rounded-full border border-border font-mono text-[0.6rem] text-muted"
+                    >
+                      {i + 1}
+                    </span>
+                    <dd className="font-display text-4xl font-semibold leading-none text-ink">
+                      {stat.value}
+                    </dd>
+                    <dt className="mt-2 pr-4 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.16em] text-muted">
+                      {stat.label}
+                    </dt>
+                  </div>
+                ))}
+              </dl>
+              <p className="border-t-2 border-ink px-5 py-3 font-mono text-[0.65rem] leading-relaxed text-muted">
+                GENERAL NOTES: 1. FIGURES ARE AS EVIDENCED IN THE DOSSIERS AND SERVICE LOG.
+                2. NOTHING IS ROUNDED UP. 3. SCALE: NTS.
+              </p>
+            </aside>
+          </Reveal>
+        )}
+      </div>
     </SectionShell>
   );
 }

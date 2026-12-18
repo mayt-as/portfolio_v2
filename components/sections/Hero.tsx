@@ -75,19 +75,54 @@ export default function Hero({ section }: SectionProps<'hero'>) {
           </div>
 
           <Reveal delay={0.15}>
-            <aside className="border-2 border-ink bg-surface">
+            <div className="space-y-6">
+              {site.photo && (
+                <figure className="border-2 border-ink bg-surface">
+                  <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
+                    <p className="font-mono text-xs uppercase tracking-[0.25em]">Operator plate</p>
+                    <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-accent">
+                      Fig. 0A △
+                    </p>
+                  </div>
+                  <div className="relative">
+                    <Image
+                      src={asset(site.photo)}
+                      alt={`${site.name}, ${site.role}`}
+                      width={720}
+                      height={900}
+                      className="aspect-[5/4] w-full object-cover object-[50%_18%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
+                      priority
+                    />
+                    <span
+                      aria-hidden="true"
+                      className="absolute left-3 top-3 flex h-6 w-6 items-center justify-center rounded-full border border-bg bg-ink/70 font-mono text-[0.65rem] text-bg"
+                    >
+                      1
+                    </span>
+                    <span
+                      aria-hidden="true"
+                      className="absolute bottom-3 right-3 flex h-6 w-6 items-center justify-center rounded-full border border-bg bg-ink/70 font-mono text-[0.65rem] text-bg"
+                    >
+                      2
+                    </span>
+                  </div>
+                  <figcaption className="border-t-2 border-ink px-5 py-3">
+                    <p className="flex flex-wrap justify-between gap-x-4 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                      <span>
+                        1 — {site.name} · 2 — Field conditions, as found
+                      </span>
+                      <span>Scale: NTS</span>
+                    </p>
+                  </figcaption>
+                </figure>
+              )}
+
+              <aside className="border-2 border-ink bg-surface">
               <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
                 <h2 className="font-mono text-xs uppercase tracking-[0.25em]">Spec sheet</h2>
-                {site.avatar && (
-                  <Image
-                    src={asset(site.avatar)}
-                    alt={site.name}
-                    width={44}
-                    height={44}
-                    className="h-11 w-11 border border-ink object-cover grayscale"
-                    priority
-                  />
-                )}
+                <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+                  Rev. Dec 2026
+                </p>
               </div>
               <dl>
                 {spec.map(([label, value]) => (
@@ -106,7 +141,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                 GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED OTHERWISE.
                 2. FIGURES ARE AS EVIDENCED; NOTHING IS ROUNDED UP.
               </p>
-            </aside>
+              </aside>
+            </div>
           </Reveal>
         </div>
       </div>

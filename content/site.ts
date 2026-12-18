@@ -15,6 +15,7 @@ export const site: SiteConfig = {
   careerStartDate: '2023-02-14',
 
   avatar: '/satyam_avatar.png',
+  photo: '/operator-plate.svg',
   resume: '/Satyam_Pandey_Resume.pdf',
 
   socials: [

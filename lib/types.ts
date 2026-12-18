@@ -35,6 +35,8 @@ export type SiteConfig = {
   careerStartDate?: string;
   /** Path inside /public, e.g. "/satyam_avatar.png". Leave empty to hide. */
   avatar?: string;
+  /** Operator-plate portrait for the hero, path inside /public. Leave empty to hide. */
+  photo?: string;
   /** Path inside /public, e.g. "/Satyam_Pandey_Resume.pdf". Leave empty to hide. */
   resume?: string;
   socials: Link[];

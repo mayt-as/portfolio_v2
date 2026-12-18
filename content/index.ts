@@ -1,5 +1,4 @@
 import type { Section } from '@/lib/types';
-import { yearsSince } from '@/lib/utils';
 import { site } from './site';
 import { experience } from './experience';
 import { projects } from './projects';
@@ -34,9 +33,9 @@ export const sections: Section[] = [
   {
     id: 'about',
     type: 'about',
-    title: 'About',
-    nav: 'About',
-    description: 'General notes',
+    title: 'Overview',
+    nav: 'Overview',
+    description: 'General notes + instrument panel — the operator, the postings, the figures as evidenced.',
     content: {
       paragraphs: [
         'I work on the part of AI that is unglamorous and decisive: making a promising prototype survive real users, real data and real latency budgets. That usually means multi-agent orchestration, retrieval quality, and backend architecture that does not fall over.',
@@ -44,10 +43,12 @@ export const sections: Section[] = [
         'Before that, at MAQ Software, I led large-scale AI initiatives: RAG chatbots serving 80K+ users, multi-agent analytics frameworks on LangGraph, Spark data pipelines, and cloud-native deployments across six regions. Responsible AI and enterprise reliability were non-negotiable constraints, not afterthoughts.',
       ],
       stats: [
-        { value: `${yearsSince(site.careerStartDate!)}+`, label: 'Years building' },
-        { value: '80K+', label: 'Users served' },
-        { value: '240x', label: 'Fastest speedup shipped' },
-        { value: `${certifications.length}`, label: 'Certifications' },
+        { value: '4+', label: 'Years building production AI' },
+        { value: '80K+', label: 'Users served by RAG platforms' },
+        { value: '240x', label: 'Report turnaround cut (8h to <2m)' },
+        { value: '+41%', label: 'Accuracy vs Power BI Copilot (DeepEval)' },
+        { value: '90%+', label: 'Retrieval accuracy (Spark pipelines)' },
+        { value: `${certifications.length}`, label: 'Certifications, valid into 2027' },
       ],
     },
   },
@@ -65,6 +66,7 @@ export const sections: Section[] = [
     type: 'experience',
     title: 'Service log',
     nav: 'Experience',
+    description: 'Postings, entries and evidence — stamped sheets S-01 onwards.',
     content: { items: experience },
   },
   {
