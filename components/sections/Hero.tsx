@@ -30,7 +30,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
           </p>
         </Reveal>
 
-        <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_22rem] lg:items-stretch">
+        <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_22rem] lg:items-start">
           <div className="flex min-w-0 flex-col">
             <Reveal delay={0.05}>
               <h1 className="font-display text-5xl font-semibold leading-[1.02] text-ink sm:text-6xl lg:text-7xl">
@@ -73,8 +73,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </Reveal>
             )}
 
-            <Reveal delay={0.28} className="mt-10 hidden lg:flex lg:flex-1 lg:flex-col">
-              <div className="flex flex-1 flex-col border-2 border-ink bg-surface">
+            <Reveal delay={0.28} className="mt-10 hidden lg:block">
+              <div className="border-2 border-ink bg-surface">
                 <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
                   <p className="font-mono text-xs uppercase tracking-[0.25em]">
                     Current deployment
@@ -83,7 +83,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                     S-01 △ In production
                   </p>
                 </div>
-                <dl className="grid flex-1 divide-y divide-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                <dl className="grid divide-y divide-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
                   {[
                     [
                       'Posting',
@@ -98,7 +98,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                       'RFQ quoting ingestion, document intelligence, Hugging Face SSO/RBAC hardening.',
                     ],
                   ].map(([label, value]) => (
-                    <div key={label} className="flex flex-col justify-center px-5 py-4">
+                    <div key={label} className="px-5 py-4">
                       <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
                         {label}
                       </dt>
@@ -106,7 +106,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                     </div>
                   ))}
                 </dl>
-                <p className="mt-auto border-t border-border px-5 py-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
                   Evidence — dossiers D-01 to D-05, sheet 02 · Service log S-01, sheet 03
                 </p>
               </div>
@@ -122,8 +122,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
 
           </div>
 
-          <Reveal delay={0.15} className="h-full">
-            <div className="flex h-full flex-col gap-6">
+          <Reveal delay={0.15}>
+            <div className="flex flex-col gap-6">
               {site.photo && (
                 <figure className="border-2 border-ink bg-surface">
                   <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
@@ -137,8 +137,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                       src={asset(site.photo)}
                       alt={`${site.name}, ${site.role}`}
                       width={720}
-                      height={900}
-                      className="aspect-[4/5] w-full object-cover object-[50%_50%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
+                      height={720}
+                      className="aspect-square w-full object-cover object-[50%_50%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
                       priority
                     />
                     <span
@@ -165,18 +165,18 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                 </figure>
               )}
 
-              <aside className="flex flex-1 flex-col border-2 border-ink bg-surface">
+              <aside className="border-2 border-ink bg-surface">
               <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
                 <h2 className="font-mono text-xs uppercase tracking-[0.25em]">Spec sheet</h2>
                 <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
                   Rev. Dec 2026
                 </p>
               </div>
-              <dl className="flex flex-1 flex-col">
+              <dl>
                 {spec.map(([label, value]) => (
                   <div
                     key={label}
-                    className="grid flex-1 grid-cols-[7.5rem_1fr] items-center gap-3 border-b border-border px-5 py-3 last:border-b-0"
+                    className="grid grid-cols-[7.5rem_1fr] items-center gap-3 border-b border-border px-5 py-2 last:border-b-0"
                   >
                     <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
                       {label}
