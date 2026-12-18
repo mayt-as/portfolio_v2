@@ -112,6 +112,14 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </div>
             </Reveal>
 
+            <Reveal delay={0.29} className="mt-8 hidden lg:block">
+              <div className="dimension-line max-w-md" aria-hidden="true" />
+              <p className="mt-3 border-l-2 border-accent pl-4 font-mono text-xs leading-relaxed text-muted">
+                GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED
+                OTHERWISE. 2. FIGURES ARE AS EVIDENCED IN THE DOSSIERS. 3. SCALE: NTS.
+              </p>
+            </Reveal>
+
             <Reveal delay={0.3} className="mt-auto hidden pt-10 lg:block">
               <nav aria-label="Sheet index" className="border-t-2 border-ink">
                 <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
@@ -163,7 +171,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                       alt={`${site.name}, ${site.role}`}
                       width={720}
                       height={900}
-                      className="aspect-[16/10] w-full object-cover object-[50%_18%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
+                      className="aspect-[4/5] w-full object-cover object-[50%_50%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
                       priority
                     />
                     <span
