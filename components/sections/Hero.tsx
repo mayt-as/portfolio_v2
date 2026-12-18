@@ -73,7 +73,46 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </Reveal>
             )}
 
-            <Reveal delay={0.3} className="mt-auto hidden pt-14 lg:block">
+            <Reveal delay={0.28} className="mt-10 hidden lg:block">
+              <div className="border-2 border-ink bg-surface">
+                <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
+                  <p className="font-mono text-xs uppercase tracking-[0.25em]">
+                    Current deployment
+                  </p>
+                  <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-accent">
+                    S-01 △ In production
+                  </p>
+                </div>
+                <dl className="grid divide-y divide-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                  {[
+                    [
+                      'Posting',
+                      'AI Forward Deployed Engineer, Visteon — Pune (hybrid), since Sep 2025.',
+                    ],
+                    [
+                      'Assignment',
+                      'Enterprise AI gateway & agent harness: governed, auditable model access for engineering teams.',
+                    ],
+                    [
+                      'Also on the bench',
+                      'RFQ quoting ingestion, document intelligence, Hugging Face SSO/RBAC hardening.',
+                    ],
+                  ].map(([label, value]) => (
+                    <div key={label} className="px-5 py-4">
+                      <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
+                        {label}
+                      </dt>
+                      <dd className="mt-2 text-sm leading-relaxed text-ink">{value}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                  Evidence — dossiers D-01 to D-05, sheet 02 · Service log S-01, sheet 03
+                </p>
+              </div>
+            </Reveal>
+
+            <Reveal delay={0.3} className="mt-auto hidden pt-10 lg:block">
               <nav aria-label="Sheet index" className="border-t-2 border-ink">
                 <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
                   <span>Index of sheets</span>
@@ -124,7 +163,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                       alt={`${site.name}, ${site.role}`}
                       width={720}
                       height={900}
-                      className="aspect-[5/4] w-full object-cover object-[50%_18%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
+                      className="aspect-[16/10] w-full object-cover object-[50%_18%] [filter:sepia(0.18)_saturate(0.92)_contrast(1.02)]"
                       priority
                     />
                     <span
