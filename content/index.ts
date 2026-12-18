@@ -11,37 +11,23 @@ import { writing } from './writing';
 export { site };
 
 /**
- * THE PAGE.
- *
- * This array is the page — order here is order on screen, and each entry's
- * `nav` label is picked up by the header automatically. To restructure the
- * site you reorder, add or delete entries; no component or route changes.
- *
- * Rules the renderer applies for you:
- *   - `enabled: false`      -> hidden, content kept
- *   - empty content         -> hidden automatically (see lib/sections.ts)
- *   - no `nav` key          -> section renders but stays out of the nav
- *   - unknown `type`        -> caught at compile time by lib/types.ts
- *
- * Available types: hero | about | experience | projects | skills | education
- *                  certifications | writing | contact | custom
- *
- * `custom` is the escape hatch — a titled list of entries with optional
- * bullets and a link, for anything that does not have a dedicated layout yet.
+ * THE PAGE — a deployment record, newest evidence first.
+ * Order here is order on screen; each entry's `nav` label is picked up by
+ * the header automatically.
  */
 export const sections: Section[] = [
   {
     id: 'home',
     type: 'hero',
     content: {
-      headline: 'I build AI systems that make it to production.',
+      headline: 'Systems that survive production.',
       intro: [
-        'Generative AI Engineer at Visteon, working on end-to-end AI and automation — multi-agent frameworks, retrieval systems and the backends that hold them together.',
+        'AI Forward Deployed Engineer at Visteon, working on production AI platforms — an enterprise AI gateway and agent harness, multi-agent frameworks, retrieval systems and the backends that hold them together.',
         'Previously at MAQ Software, where I led RAG platforms serving 80K+ users and shipped analytics agents on top of enterprise data.',
       ],
       actions: [
+        { label: 'View deployment record', href: '#work' },
         { label: 'Get in touch', href: '#contact' },
-        { label: 'View work', href: '#experience' },
       ],
     },
   },
@@ -50,10 +36,11 @@ export const sections: Section[] = [
     type: 'about',
     title: 'About',
     nav: 'About',
+    description: 'General notes',
     content: {
       paragraphs: [
         'I work on the part of AI that is unglamorous and decisive: making a promising prototype survive real users, real data and real latency budgets. That usually means multi-agent orchestration, retrieval quality, and backend architecture that does not fall over.',
-        'At Visteon I architect and deploy AI and automation systems — a full-stack report automation platform that took reporting from eight hours to under two minutes, and a computer-vision pipeline that lifted document processing productivity by over 90%.',
+        'At Visteon I architect and deploy AI systems and the platforms around them — an enterprise AI gateway and agent harness that took model access from per-team keys to governed, auditable self-service, document-intelligence and quoting pipelines over multimodal engineering documents, and a report automation platform that took reporting from eight hours to under two minutes.',
         'Before that, at MAQ Software, I led large-scale AI initiatives: RAG chatbots serving 80K+ users, multi-agent analytics frameworks on LangGraph, Spark data pipelines, and cloud-native deployments across six regions. Responsible AI and enterprise reliability were non-negotiable constraints, not afterthoughts.',
       ],
       stats: [
@@ -65,38 +52,39 @@ export const sections: Section[] = [
     },
   },
   {
+    id: 'work',
+    type: 'projects',
+    title: 'Deployment dossiers',
+    nav: 'Work',
+    description:
+      'Built at work, so the code is proprietary — here is what these systems do, what constrained them, and the evidence they shipped.',
+    content: { items: projects },
+  },
+  {
     id: 'experience',
     type: 'experience',
-    title: 'Experience',
+    title: 'Service log',
     nav: 'Experience',
     content: { items: experience },
   },
   {
-    id: 'projects',
-    type: 'projects',
-    title: 'Selected work',
-    nav: 'Work',
-    description: 'Built at work, so the code is proprietary — here is what these systems do.',
-    content: { items: projects },
-  },
-  {
     id: 'skills',
     type: 'skills',
-    title: 'Toolkit',
+    title: 'Toolkit index',
     nav: 'Skills',
     content: { groups: skills },
-  },
-  {
-    id: 'education',
-    type: 'education',
-    title: 'Education',
-    content: { items: education },
   },
   {
     id: 'certifications',
     type: 'certifications',
     title: 'Certifications',
     content: { items: certifications },
+  },
+  {
+    id: 'education',
+    type: 'education',
+    title: 'Education',
+    content: { items: education },
   },
   {
     id: 'writing',

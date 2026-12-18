@@ -86,12 +86,19 @@ export type Project = {
   name: string;
   description: string;
   period?: string;
-  /** Rendered as small monospace chips. */
   stack?: string[];
   links?: Link[];
   /** Short outcome line, e.g. "240x faster report turnaround". */
   impact?: string;
   featured?: boolean;
+  /** Deployment-dossier fields (Field Manual layout). All optional. */
+  code?: string;
+  problem?: string;
+  constraint?: string;
+  shipped?: string;
+  evidence?: string;
+  /** Which annotated diagram / interactive piece renders inside the dossier. */
+  diagram?: 'gateway-trace' | 'rfq-pipeline';
 };
 
 export type ProjectsContent = {

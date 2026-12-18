@@ -1,10 +1,13 @@
 import type { SkillGroup } from '@/lib/types';
 
-/** Add or remove a group and the layout adapts — no component changes needed. */
+/** Rendered as a toolkit index (ruled rows), not a pill cloud. */
 export const skills: SkillGroup[] = [
   {
     label: 'AI & Agents',
     items: [
+      'AI gateway & agent harness',
+      'LLMOps',
+      'Multi-provider model routing',
       'LangGraph',
       'LangChain',
       'Semantic Kernel',
@@ -13,16 +16,34 @@ export const skills: SkillGroup[] = [
       'Prompt engineering',
       'DeepEval',
       'Milvus',
-      'GPT-5 mini',
+      'Docling',
     ],
   },
   {
     label: 'Machine Learning',
-    items: ['PyTorch', 'Hugging Face Transformers', 'Computer Vision', 'YOLO', 'OpenCV'],
+    items: [
+      'PyTorch',
+      'Hugging Face Transformers',
+      'Embedding models',
+      'llama.cpp (GGUF)',
+      'Computer Vision',
+      'YOLO',
+      'OpenCV',
+    ],
   },
   {
     label: 'Backend',
-    items: ['Python', 'FastAPI', 'REST APIs', 'Docker', 'SQL Server', 'Oracle', 'PostgreSQL'],
+    items: [
+      'Python',
+      'FastAPI',
+      'REST APIs',
+      'Async background jobs',
+      'Docker',
+      'Redis',
+      'PostgreSQL',
+      'SQL Server',
+      'Oracle',
+    ],
   },
   {
     label: 'Frontend',
@@ -32,6 +53,8 @@ export const skills: SkillGroup[] = [
     label: 'Data & Cloud',
     items: [
       'Azure',
+      'Entra ID SSO/SCIM',
+      'RBAC',
       'Databricks',
       'Snowflake',
       'Microsoft Fabric',

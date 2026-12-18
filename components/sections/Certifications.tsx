@@ -5,31 +5,38 @@ import Reveal from '../Reveal';
 export default function Certifications({ section }: SectionProps<'certifications'>) {
   return (
     <SectionShell id={section.id} title={section.title} description={section.description}>
-      <div className="grid gap-x-8 gap-y-4 sm:grid-cols-2">
+      <div className="border-2 border-ink bg-surface">
         {section.content.items.map((cert, i) => {
           const inner = (
             <>
-              <p className="text-sm text-ink">{cert.name}</p>
-              <p className="mt-0.5 text-xs text-muted">
-                {cert.issuer}
-                {cert.issued && ` · Issued ${cert.issued}`}
-                {cert.expires && ` · Expires ${cert.expires}`}
-              </p>
+              <span className="font-mono text-xs text-accent">
+                C-{String(i + 1).padStart(2, '0')}
+              </span>
+              <span className="min-w-0">
+                <span className="block break-words font-medium text-ink">{cert.name}</span>
+                <span className="mt-0.5 block break-words font-mono text-xs text-muted">
+                  {cert.issuer}
+                  {cert.issued && ` · Issued ${cert.issued}`}
+                  {cert.expires && ` · Expires ${cert.expires}`}
+                </span>
+              </span>
+              {cert.href && (
+                <span aria-hidden="true" className="ml-auto flex-none font-mono text-accent">
+                  ↗
+                </span>
+              )}
             </>
           );
+          const className =
+            'flex items-baseline gap-4 border-b border-border px-4 py-4 last:border-b-0 sm:px-6';
           return (
-            <Reveal key={cert.name} delay={(i % 6) * 0.03} className="h-full">
+            <Reveal key={cert.name} delay={Math.min(i, 3) * 0.03}>
               {cert.href ? (
-                <a
-                  href={cert.href}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="block h-full rounded-md border border-border p-4 transition-colors hover:border-accent/40"
-                >
+                <a href={cert.href} target="_blank" rel="noreferrer" className={`${className} transition-colors hover:bg-bg`}>
                   {inner}
                 </a>
               ) : (
-                <div className="h-full rounded-md border border-border p-4">{inner}</div>
+                <div className={className}>{inner}</div>
               )}
             </Reveal>
           );

@@ -6,9 +6,9 @@ import type { SiteConfig } from '@/lib/types';
  */
 export const site: SiteConfig = {
   name: 'Satyam Pandey',
-  role: 'Generative AI Engineer',
+  role: 'AI Forward Deployed Engineer',
   tagline:
-    'I build production-grade AI systems — multi-agent frameworks, RAG platforms and the backends that keep them reliable.',
+    'I build AI systems that survive production — an enterprise AI gateway and agent harness, retrieval platforms and the backends that hold them together.',
   location: 'Pune, Maharashtra, India',
   email: 'satyampandey684@gmail.com',
   url: 'https://mayt-as.github.io/portfolio_v2',
@@ -26,15 +26,17 @@ export const site: SiteConfig = {
 
   keywords: [
     'Satyam Pandey',
-    'Generative AI Engineer',
+    'AI Forward Deployed Engineer',
+    'AI gateway',
+    'Agent harness',
     'Multi-agent systems',
     'LangGraph',
     'RAG',
+    'LLMOps',
     'FastAPI',
     'Python',
     'Azure',
-    'Data Engineering',
   ],
 
-  footerNote: 'Built with Next.js and Tailwind. Deployed on GitHub Pages.',
+  footerNote: 'Deployment record, Rev. Dec 2026. Built with Next.js and Tailwind; deployed on GitHub Pages.',
 };

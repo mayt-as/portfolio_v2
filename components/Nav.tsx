@@ -19,23 +19,26 @@ export default function Nav({ items }: { items: { id: string; label: string }[] 
   return (
     <header
       className={cn(
-        'fixed inset-x-0 top-0 z-50 transition-colors duration-300',
-        scrolled ? 'bg-bg/80 backdrop-blur border-b border-border' : 'bg-transparent'
+        'fixed inset-x-0 top-0 z-50 border-b-2 border-ink bg-bg transition-shadow duration-300',
+        scrolled && 'shadow-[0_2px_0_rgba(23,21,18,0.08)]'
       )}
     >
-      <nav className="mx-auto flex max-w-content items-center justify-between px-6 py-4">
-        <a href="#home" className="font-mono text-sm text-ink hover:text-accent transition-colors">
+      <nav className="mx-auto flex max-w-content items-center justify-between gap-6 px-6 py-3">
+        <a href="#home" className="font-mono text-sm font-semibold uppercase tracking-wide text-ink">
           {site.name}
+          <span className="ml-3 hidden font-normal normal-case tracking-normal text-muted sm:inline">
+            Deployment record · Rev. Dec 2026
+          </span>
         </a>
 
-        <ul className="hidden gap-8 sm:flex">
-          {items.map((item) => (
+        <ul className="hidden gap-7 md:flex">
+          {items.map((item, i) => (
             <li key={item.id}>
               <a
                 href={`#${item.id}`}
-                className="text-sm text-muted link-underline hover:text-ink transition-colors"
+                className="font-mono text-xs uppercase tracking-[0.15em] text-muted transition-colors hover:text-accent"
               >
-                {item.label}
+                <span className="text-accent">{String(i + 1).padStart(2, '0')}</span> {item.label}
               </a>
             </li>
           ))}
@@ -44,7 +47,7 @@ export default function Nav({ items }: { items: { id: string; label: string }[] 
         <button
           type="button"
           aria-label={open ? 'Close menu' : 'Open menu'}
-          className="text-ink sm:hidden"
+          className="text-ink md:hidden"
           onClick={() => setOpen((v) => !v)}
         >
           {open ? <X size={20} /> : <Menu size={20} />}
@@ -52,15 +55,15 @@ export default function Nav({ items }: { items: { id: string; label: string }[] 
       </nav>
 
       {open && (
-        <ul className="flex flex-col gap-1 border-t border-border bg-bg px-6 pb-4 sm:hidden">
-          {items.map((item) => (
-            <li key={item.id}>
+        <ul className="flex flex-col border-t border-border bg-bg px-6 pb-4 md:hidden">
+          {items.map((item, i) => (
+            <li key={item.id} className="border-b border-border last:border-b-0">
               <a
                 href={`#${item.id}`}
-                className="block py-2 text-sm text-muted hover:text-ink transition-colors"
+                className="block py-3 font-mono text-sm uppercase tracking-[0.15em] text-ink"
                 onClick={() => setOpen(false)}
               >
-                {item.label}
+                <span className="text-accent">{String(i + 1).padStart(2, '0')}</span> {item.label}
               </a>
             </li>
           ))}
