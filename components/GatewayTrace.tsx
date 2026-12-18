@@ -63,7 +63,7 @@ export default function GatewayTrace() {
                 <span
                   aria-hidden="true"
                   className={cn(
-                    'absolute left-0 top-4 h-px w-full -translate-x-1/2',
+                    'absolute left-0 top-5 h-[2px] w-full -translate-x-1/2 -translate-y-1/2',
                     i <= step ? 'bg-accent' : 'bg-border'
                   )}
                 />

@@ -23,7 +23,7 @@ export default function RfqDiagram() {
       </figcaption>
 
       <div className="px-4 py-5 sm:px-5">
-        <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
+        <ol className="grid gap-x-3 gap-y-8 sm:grid-cols-2 sm:gap-y-3 lg:grid-cols-5 lg:gap-x-9">
           {BOXES.map((box, i) => (
             <li key={box.n} className="relative min-w-0 border border-ink bg-surface p-3">
               <span
@@ -37,12 +37,29 @@ export default function RfqDiagram() {
               </p>
               <p className="mt-1.5 break-words text-xs leading-relaxed text-muted">{box.note}</p>
               {i < BOXES.length - 1 && (
-                <span
-                  aria-hidden="true"
-                  className="absolute -right-2.5 top-1/2 z-10 hidden -translate-y-1/2 font-mono text-accent lg:block"
-                >
-                  →
-                </span>
+                <>
+                  {/* Desktop: connector centred in the 2.25rem gap, shaft spanning
+                      edge to edge, arrowhead touching the next box. */}
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 36 12"
+                    className="absolute -right-9 top-1/2 z-10 hidden h-3 w-9 -translate-y-1/2 text-accent lg:block"
+                    fill="none"
+                  >
+                    <line x1="0" y1="6" x2="28" y2="6" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="M27 1 L36 6 L27 11 Z" fill="currentColor" />
+                  </svg>
+                  {/* Mobile stacked: connector centred in the vertical gap, pointing down. */}
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 12 32"
+                    className="absolute -bottom-8 left-1/2 z-10 h-8 w-3 -translate-x-1/2 text-accent sm:hidden"
+                    fill="none"
+                  >
+                    <line x1="6" y1="0" x2="6" y2="24" stroke="currentColor" strokeWidth="1.5" />
+                    <path d="M1 23 L6 32 L11 23 Z" fill="currentColor" />
+                  </svg>
+                </>
               )}
             </li>
           ))}

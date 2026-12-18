@@ -73,8 +73,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </Reveal>
             )}
 
-            <Reveal delay={0.28} className="mt-10 hidden lg:block">
-              <div className="border-2 border-ink bg-surface">
+            <Reveal delay={0.28} className="mt-10 hidden lg:flex lg:flex-1 lg:flex-col">
+              <div className="flex flex-1 flex-col border-2 border-ink bg-surface">
                 <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
                   <p className="font-mono text-xs uppercase tracking-[0.25em]">
                     Current deployment
@@ -83,7 +83,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                     S-01 △ In production
                   </p>
                 </div>
-                <dl className="grid divide-y divide-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
+                <dl className="grid flex-1 divide-y divide-border sm:grid-cols-3 sm:divide-x sm:divide-y-0">
                   {[
                     [
                       'Posting',
@@ -98,7 +98,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                       'RFQ quoting ingestion, document intelligence, Hugging Face SSO/RBAC hardening.',
                     ],
                   ].map(([label, value]) => (
-                    <div key={label} className="px-5 py-4">
+                    <div key={label} className="flex flex-col justify-center px-5 py-4">
                       <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
                         {label}
                       </dt>
@@ -106,13 +106,13 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                     </div>
                   ))}
                 </dl>
-                <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                <p className="mt-auto border-t border-border px-5 py-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
                   Evidence — dossiers D-01 to D-05, sheet 02 · Service log S-01, sheet 03
                 </p>
               </div>
             </Reveal>
 
-            <Reveal delay={0.29} className="mt-auto hidden pt-8 lg:block">
+            <Reveal delay={0.29} className="mt-8 hidden lg:block">
               <div className="dimension-line max-w-md" aria-hidden="true" />
               <p className="mt-3 border-l-2 border-accent pl-4 font-mono text-xs leading-relaxed text-muted">
                 GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED
