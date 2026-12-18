@@ -74,7 +74,7 @@ is applied.
   keyboard-operable gateway trace, `prefers-reduced-motion` respected.
 - Work described on the site is generalised for public posting (e.g. the enterprise
   AI gateway is named only as "Enterprise AI Gateway & Agent Harness"); figures are
-  as evidenced, nothing rounded up.
+  as evidenced in the dossiers.
 
 ## CI and deployment — read before merging
 

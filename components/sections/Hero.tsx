@@ -30,8 +30,8 @@ export default function Hero({ section }: SectionProps<'hero'>) {
           </p>
         </Reveal>
 
-        <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_22rem]">
-          <div>
+        <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_22rem] lg:items-stretch">
+          <div className="flex min-w-0 flex-col">
             <Reveal delay={0.05}>
               <h1 className="font-display text-5xl font-semibold leading-[1.02] text-ink sm:text-6xl lg:text-7xl">
                 {headline ?? site.role}
@@ -72,9 +72,43 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                 </div>
               </Reveal>
             )}
+
+            <Reveal delay={0.3} className="mt-auto hidden pt-14 lg:block">
+              <nav aria-label="Sheet index" className="border-t-2 border-ink">
+                <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+                  <span>Index of sheets</span>
+                  <span className="text-accent">Continue below ↓</span>
+                </p>
+                <ul className="mt-3 grid grid-cols-4 divide-x divide-border border-y border-border">
+                  {[
+                    ['01', 'Overview', '#about'],
+                    ['02', 'Dossiers', '#work'],
+                    ['03', 'Service log', '#experience'],
+                    ['04', 'Toolkit', '#skills'],
+                  ].map(([no, label, href]) => (
+                    <li key={href}>
+                      <a
+                        href={href}
+                        className="block px-3 py-3 transition-colors hover:bg-surface"
+                      >
+                        <span className="font-mono text-[0.65rem] tracking-[0.2em] text-accent">
+                          {no}
+                        </span>
+                        <span className="mt-1 block font-mono text-xs uppercase tracking-wide text-ink">
+                          {label}
+                        </span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+                <p className="pt-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                  Deployment status — in production · Pune, hybrid · Rev. Dec 2026 △
+                </p>
+              </nav>
+            </Reveal>
           </div>
 
-          <Reveal delay={0.15}>
+          <Reveal delay={0.15} className="h-full">
             <div className="space-y-6">
               {site.photo && (
                 <figure className="border-2 border-ink bg-surface">
@@ -139,7 +173,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </dl>
               <p className="border-t border-border px-5 py-3 font-mono text-[0.65rem] leading-relaxed text-muted">
                 GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED OTHERWISE.
-                2. FIGURES ARE AS EVIDENCED; NOTHING IS ROUNDED UP.
+                2. FIGURES ARE AS EVIDENCED IN THE DOSSIERS.
               </p>
               </aside>
             </div>

@@ -6,106 +6,545 @@ endobj
 << /Type /Pages /Kids [3 0 R] /Count 1 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R /Annots [8 0 R 9 0 R 10 0 R] >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /FR 5 0 R /FB 6 0 R /FI 7 0 R /FBI 8 0 R >> >> /Contents 4 0 R /Annots [9 0 R 10 0 R 11 0 R] >>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
-endobj
-5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
-endobj
-6 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
-endobj
-7 0 obj
-<< /Length 7926 >>
+<< /Length 34512 >>
 stream
-BT /F2 22 Tf 0 0 0 rg 0 Tc 1 0 0 1 225.5 802.0 Tm (Satyam Pandey) Tj ET
-BT /F3 11 Tf 0 0 0 rg 0 Tc 1 0 0 1 224.6 786.0 Tm (AI Forward Deployed Engineer) Tj ET
-BT /F1 9 Tf 0 0 0 rg 0 Tc 1 0 0 1 178.2 772.0 Tm (Pune, India  |  satyampandey684@gmail.com  |  +91 88405 80212) Tj ET
-BT /F1 9 Tf 0 0 0 rg 0 Tc 1 0 0 1 133.7 760.0 Tm (mayt-as.github.io/portfolio_v2  |  github.com/mayt-as  |  linkedin.com/in/satyampande) Tj ET
-0.8 w 0 0 0 RG 40 752.0 m 555.28 752.0 l S
-BT /F2 10.5 Tf 0 0 0 rg 0.6 Tc 1 0 0 1 40.0 736.0 Tm (SUMMARY) Tj ET
-0.5 w 0 0 0 RG 40 732.0 m 555.28 732.0 l S
-BT /F1 10 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 719.0 Tm (AI Forward Deployed Engineer with 3 years 10 months building production GenAI systems - an enterprise AI gateway) Tj ET
-BT /F1 10 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 706.2 Tm (and agent harness, ontology-grounded RAG, and multi-agent analytics - in Python/FastAPI and React/TypeScript on) Tj ET
-BT /F1 10 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 693.4 Tm (Azure, with governed model access \(SSO, budgets, audit logging\) and DeepEval-based evaluation.) Tj ET
-BT /F2 10.5 Tf 0 0 0 rg 0.6 Tc 1 0 0 1 40.0 676.6 Tm (EXPERIENCE) Tj ET
-0.5 w 0 0 0 RG 40 672.6 m 555.28 672.6 l S
-BT /F2 10.6 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 659.6 Tm (AI Forward Deployed Engineer - Visteon Corporation) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 0 Tc 1 0 0 1 477.3 659.6 Tm (Sep 2025 - Present) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 647.1 Tm (Pune, India \(Hybrid\)) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 633.6 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 633.6 Tm (Co-delivered an enterprise AI gateway and agent harness from pilot to production: governed, auditable) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 621.2 Tm (access to multiple model providers via a self-hosted gateway with SSO, team budgets and audit logging;) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 608.8 Tm (built the QA environment, authored SSO/SCIM and upgrade runbooks, onboarded team admins.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 594.9 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 594.9 Tm (Re-architected ingestion for an ontology-grounded RAG quoting platform: multimodal Docling parsing moved) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 582.5 Tm (off the FastAPI event loop into queued background jobs with status polling and isolated worker pools;) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 570.1 Tm (evaluated cloud vs on-prem CPU \(GGUF/llama.cpp\) embeddings.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 556.2 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 556.2 Tm (Hardened an enterprise Hugging Face organisation with Entra ID SAML SSO, group-based RBAC and) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 543.8 Tm (private-by-default repositories, with documented validation and a risk-based SCIM deferral decision.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 529.9 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 529.9 Tm (Architected a full-stack agentic document-intelligence platform \(React, TypeScript, FastAPI, Milvus\):) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 517.5 Tm (5-stage LLM classification, semantic deduplication/conflict detection, auto-evaluation loop; requirements) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 505.1 Tm (traced across hundreds of documents in seconds instead of days. Also fine-tuned Donut \(PyTorch\) for) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 492.7 Tm (invoice extraction across 10,000+ daily PDFs and built a YOLO + OpenCV logo-replacement engine lifting) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 480.3 Tm (processing productivity 90%.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 466.4 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 466.4 Tm (Built a React + FastAPI report automation platform cutting turnaround 240x \(8 hours to under 2 minutes\);) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 454.0 Tm (interview panellist for Generative AI Developer hiring, mentor, and led a coding-agent model migration) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 441.6 Tm (through cutover.) Tj ET
-BT /F2 10.6 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 424.7 Tm (Software Engineer - MAQ Software) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 0 Tc 1 0 0 1 472.2 424.7 Tm (Feb 2023 - Sep 2025) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 412.2 Tm (Noida, India \(On-site\)) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 398.7 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 398.7 Tm (Architected a LangGraph multi-agent analytics framework \(SQL/DAX generation, evaluation, metadata) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 386.3 Tm (enrichment\) over SQL Lakehouse and Power BI semantic models; cut manual query time 45% and benchmarked vs) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 373.9 Tm (Power BI Copilot with DeepEval at +35% groundedness and +41% accuracy.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 360.0 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 360.0 Tm (Built a RAG chatbot serving 80K+ users \(Python, FastAPI, vector search\) with 95%+ Responsible AI) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 347.6 Tm (compliance; Spark chunking/vectorising pipelines achieved 90%+ retrieval accuracy.) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 333.7 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 333.7 Tm (Built Semantic Kernel agent solutions and deployed containerised inference services with Docker across a) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 321.3 Tm (6-region high-availability setup; led front-end accessibility remediation to WCAG 2.1 AA \(audit score 54) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 308.9 Tm (to 92\).) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 42.0 295.0 Tm (-) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 295.0 Tm (Optimised SQL Server databases/stored procedures and built SSIS ETL pipelines consolidating data across) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 51.0 282.6 Tm (multiple sources.) Tj ET
-BT /F2 10.5 Tf 0 0 0 rg 0.6 Tc 1 0 0 1 40.0 264.7 Tm (TECHNICAL SKILLS) Tj ET
-0.5 w 0 0 0 RG 40 260.7 m 555.28 260.7 l S
-BT /F2 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 247.7 Tm (AI & Agents) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 247.7 Tm (AI gateway & agent harness, LLMOps, multi-provider routing, LangGraph, LangChain, Semantic) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 235.3 Tm (Kernel, RAG, DeepEval, Milvus, Docling) Tj ET
-BT /F2 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 221.9 Tm (ML & Backend) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 221.9 Tm (PyTorch, Hugging Face Transformers, embeddings, llama.cpp \(GGUF\), YOLO, OpenCV; Python,) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 209.5 Tm (FastAPI, Docker, Redis, PostgreSQL) Tj ET
-BT /F2 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 196.1 Tm (Frontend & Cloud) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 196.1 Tm (React, Next.js, Angular, TypeScript, Tailwind CSS; Azure, Entra ID SSO/SCIM, RBAC,) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 132.0 183.7 Tm (Databricks, Snowflake, Fabric, Spark) Tj ET
-BT /F2 10.5 Tf 0 0 0 rg 0.6 Tc 1 0 0 1 40.0 167.3 Tm (CERTIFICATIONS) Tj ET
-0.5 w 0 0 0 RG 40 163.3 m 555.28 163.3 l S
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 150.3 Tm (Databricks Data Engineer Associate; SnowPro Core; Azure AI Engineer Associate; Azure Developer Associate; Fabric) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 137.9 Tm (Data Engineer Associate; Fabric Analytics Engineer Associate \(all valid into 2027\).) Tj ET
-BT /F2 10.5 Tf 0 0 0 rg 0.6 Tc 1 0 0 1 40.0 121.5 Tm (EDUCATION) Tj ET
-0.5 w 0 0 0 RG 40 117.5 m 555.28 117.5 l S
-BT /F2 9.8 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 104.5 Tm (B.Tech, Information Technology - IIIT Bhubaneswar \(CGPA 7.72\)) Tj ET
-BT /F3 9.5 Tf 0 0 0 rg 0 Tc 1 0 0 1 474.1 104.5 Tm (Aug 2019 - Jul 2023) Tj ET
-BT /F1 9.9 Tf 0 0 0 rg 0 Tc 1 0 0 1 40.0 92.5 Tm (LeetCode Knight - rated 1972, top 3% globally, 1500+ problems solved.) Tj ET
+0 g 0 G
+BT /FB 22.00 Tf 1.20 Tc 1 0 0 1 196.83 804.89 Tm (SATYAM PANDEY) Tj ET
+BT /FI 11.00 Tf 0.00 Tc 1 0 0 1 227.73 786.89 Tm (AI Forward Deployed Engineer) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 165.60 772.89 Tm (Pune, India  |  satyampandey684@gmail.com  |  +91 88405 80212) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 125.40 759.39 Tm (mayt-as.github.io/portfolio_v2) Tj ET
+0.4 w 125.40 757.39 m 248.16 757.39 l S
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 248.16 759.39 Tm (  |  ) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 260.16 759.39 Tm (github.com/mayt-as) Tj ET
+0.4 w 260.16 757.39 m 339.86 757.39 l S
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 339.86 759.39 Tm (  |  ) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 351.87 759.39 Tm (linkedin.com/in/satyampande) Tj ET
+0.4 w 351.87 757.39 m 469.88 757.39 l S
+BT /FB 11.00 Tf 0.60 Tc 1 0 0 1 34.00 743.39 Tm (SUMMARY) Tj ET
+0.7 w 34 738.89 m 561.28 738.89 l S
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 34.00 726.39 Tm (AI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.05 726.39 Tm (Forward) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 83.44 726.39 Tm (Deployed) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 124.82 726.39 Tm (Engineer) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 163.41 726.39 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 183.69 726.39 Tm (3) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 191.19 726.39 Tm (years) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 214.79 726.39 Tm (10) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 227.29 726.39 Tm (months) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 259.23 726.39 Tm (building) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 295.06 726.39 Tm (production) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 340.89 726.39 Tm (GenAI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 370.60 726.39 Tm (systems) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 404.77 726.39 Tm (-) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 410.60 726.39 Tm (enterprise) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 452.52 726.39 Tm (AI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 465.57 726.39 Tm (gateway) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 501.39 726.39 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 518.32 726.39 Tm (agent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 34.00 713.59 Tm (harness,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 68.99 713.59 Tm (ontology-grounded) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 148.14 713.59 Tm (RAG,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 174.26 713.59 Tm (multi-agent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 222.86 713.59 Tm (analytics) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 260.89 713.59 Tm (-) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 266.72 713.59 Tm (in) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 277.00 713.59 Tm (Python/FastAPI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 343.40 713.59 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 360.34 713.59 Tm (React/TypeScript) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 432.11 713.59 Tm (on) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 444.61 713.59 Tm (Azure,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 474.04 713.59 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 494.32 713.59 Tm (governed) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 534.03 713.59 Tm (model) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 34.00 700.79 Tm (access) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 62.03 700.79 Tm (\(SSO,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 88.71 700.79 Tm (budgets,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 124.82 700.79 Tm (audit) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 147.31 700.79 Tm (logging\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 183.70 700.79 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 200.63 700.79 Tm (DeepEval) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 242.55 700.79 Tm (evaluation.) Tj ET
+BT /FB 11.00 Tf 0.60 Tc 1 0 0 1 34.00 679.99 Tm (EXPERIENCE) Tj ET
+0.7 w 34 675.49 m 561.28 675.49 l S
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 34.00 662.99 Tm (AI) Tj ET
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 48.63 662.99 Tm (Forward) Tj ET
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 91.92 662.99 Tm (Deployed) Tj ET
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 137.61 662.99 Tm (Engineer) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 182.10 662.99 Tm () Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 184.79 662.99 Tm (|) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 189.62 662.99 Tm (Visteon) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 225.11 662.99 Tm (Corporation) Tj ET
+BT /FB 10.50 Tf 0.00 Tc 1 0 0 1 478.94 662.99 Tm (Sep 2025 - Present) Tj ET
+BT /FI 10.00 Tf 0.00 Tc 1 0 0 1 34.00 649.49 Tm (Pune, India \(Hybrid\)) Tj ET
+BT /FI 9.50 Tf 0.00 Tc 1 0 0 1 399.99 649.49 Tm (Python, FastAPI, React, TypeScript, Azure) Tj ET
+37.15 638.19 m 37.15 638.94 37.75 639.54 38.50 639.54 c 39.25 639.54 39.85 638.94 39.85 638.19 c 39.85 637.44 39.25 636.84 38.50 636.84 c 37.75 636.84 37.15 637.44 37.15 638.19 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 634.99 Tm (Co-delivered) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 101.70 634.99 Tm (an) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 113.64 634.99 Tm (enterprise) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 155.56 634.99 Tm (AI) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 169.18 634.99 Tm (gateway) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 206.67 634.99 Tm (and) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 225.29 634.99 Tm (agent) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 251.12 634.99 Tm (harness) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 286.41 634.99 Tm (from) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 308.35 634.99 Tm (pilot) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 329.18 634.99 Tm (to) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 339.46 634.99 Tm (production,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 387.78 634.99 Tm (governed,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 429.99 634.99 Tm (auditable) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 469.13 634.99 Tm (access) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 497.16 634.99 Tm (to) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 507.44 634.99 Tm (multiple) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 622.64 Tm (model) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 74.49 622.64 Tm (providers) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 114.76 622.64 Tm (via) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 129.48 622.64 Tm (a) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 136.41 622.64 Tm (self-hosted) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 182.79 622.64 Tm (gateway) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 218.60 622.64 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 238.88 622.64 Tm (SSO,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 262.23 622.64 Tm (team) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 284.16 622.64 Tm (budgets) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 317.76 622.64 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 334.70 622.64 Tm (audit) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 357.19 622.64 Tm (logging;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 393.02 622.64 Tm (built) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 413.86 622.64 Tm (the) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 428.57 622.64 Tm (QA) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 445.52 622.64 Tm (environment,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 501.05 622.64 Tm (authored) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 610.29 Tm (SSO/SCIM) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 95.08 610.29 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 112.02 610.29 Tm (upgrade) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 146.73 610.29 Tm (runbooks,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 188.95 610.29 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 205.89 610.29 Tm (onboarded) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 250.59 610.29 Tm (team) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 272.52 610.29 Tm (admins.) Tj ET
+37.15 598.54 m 37.15 599.29 37.75 599.89 38.50 599.89 c 39.25 599.89 39.85 599.29 39.85 598.54 c 39.85 597.79 39.25 597.19 38.50 597.19 c 37.75 597.19 37.15 597.79 37.15 598.54 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 595.34 Tm (Re-architected) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 107.79 595.34 Tm (document) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 149.72 595.34 Tm (ingestion) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 188.88 595.34 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 203.05 595.34 Tm (an) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 214.98 595.34 Tm (ontology-grounded) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 298.43 595.34 Tm (RAG) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 323.16 595.34 Tm (quoting) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 358.45 595.34 Tm (platform,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 401.23 595.34 Tm (moving) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 434.28 595.34 Tm (multimodal) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 482.88 595.34 Tm (Docling) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 517.60 595.34 Tm (parsing) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 549.54 595.34 Tm (off) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 582.99 Tm (the) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 61.71 582.99 Tm (FastAPI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 97.00 582.99 Tm (event) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 121.15 582.99 Tm (loop) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 141.43 582.99 Tm (into) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 159.48 582.99 Tm (queued) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 190.86 582.99 Tm (jobs) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 210.03 582.99 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 230.30 582.99 Tm (status) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 255.58 582.99 Tm (polling) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 286.41 582.99 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 303.35 582.99 Tm (isolated) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 336.95 582.99 Tm (worker) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 367.77 582.99 Tm (pools) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 391.94 582.99 Tm (so) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 403.33 582.99 Tm (large) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 425.63 582.99 Tm (uploads) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 459.24 582.99 Tm (no) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 471.74 582.99 Tm (longer) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 499.79 582.99 Tm (froze) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 522.82 582.99 Tm (the) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 537.54 582.99 Tm (API;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 570.64 Tm (evaluated) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 87.80 570.64 Tm (cloud) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 112.52 570.64 Tm (vs) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 123.91 570.64 Tm (on-prem) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 160.29 570.64 Tm (CPU) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 182.25 570.64 Tm (\(GGUF/llama.cpp\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 260.56 570.64 Tm (embeddings.) Tj ET
+37.15 558.89 m 37.15 559.64 37.75 560.24 38.50 560.24 c 39.25 560.24 39.85 559.64 39.85 558.89 c 39.85 558.14 39.25 557.54 38.50 557.54 c 37.75 557.54 37.15 558.14 37.15 558.89 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 555.69 Tm (Hardened) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 88.37 555.69 Tm (an) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 100.30 555.69 Tm (enterprise) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 146.12 555.69 Tm (Hugging) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 185.30 555.69 Tm (Face) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 207.78 555.69 Tm (organisation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 263.62 555.69 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 283.90 555.69 Tm (Entra) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 308.05 555.69 Tm (ID) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 321.11 555.69 Tm (SAML) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 351.39 555.69 Tm (SSO,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 374.74 555.69 Tm (group-based) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 426.67 555.69 Tm (RBAC) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 456.41 555.69 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 473.35 555.69 Tm (private-by-default) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 543.34 Tm (repositories;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 98.93 543.34 Tm (documented) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 150.30 543.34 Tm (validation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 192.78 543.34 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 209.72 543.34 Tm (a) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 216.66 543.34 Tm (risk-based) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 260.25 543.34 Tm (SCIM) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 287.21 543.34 Tm (deferral) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 320.80 543.34 Tm (before) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 348.84 543.34 Tm (handover) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 388.54 543.34 Tm (to) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 398.82 543.34 Tm (operations.) Tj ET
+37.15 531.59 m 37.15 532.34 37.75 532.94 38.50 532.94 c 39.25 532.94 39.85 532.34 39.85 531.59 c 39.85 530.84 39.25 530.24 38.50 530.24 c 37.75 530.24 37.15 530.84 37.15 531.59 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 528.39 Tm (Architected) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 96.14 528.39 Tm (a) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 103.07 528.39 Tm (full-stack) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 143.34 528.39 Tm (agentic) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 176.38 528.39 Tm (document-intelligence) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 272.76 528.39 Tm (platform) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 313.03 528.39 Tm (\(React,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 344.12 528.39 Tm (TypeScript,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 392.86 528.39 Tm (FastAPI,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 430.64 528.39 Tm (Milvus\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 464.81 528.39 Tm (-) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 470.64 528.39 Tm (5-stage) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 502.02 528.39 Tm (LLM) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 516.04 Tm (classification,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 104.75 516.04 Tm (semantic) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.79 516.04 Tm (deduplication/conflict) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 233.02 516.04 Tm (detection,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 274.67 516.04 Tm (auto-evaluation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 339.36 516.04 Tm (loop) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 359.64 516.04 Tm (-) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 365.47 516.04 Tm (tracing) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 395.73 516.04 Tm (requirements) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 450.43 516.04 Tm (across) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 477.92 516.04 Tm (hundreds) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 517.08 516.04 Tm (of) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 503.69 Tm (automotive) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 94.48 503.69 Tm (documents) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 140.30 503.69 Tm (in) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 150.58 503.69 Tm (seconds) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 184.74 503.69 Tm (instead) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 215.56 503.69 Tm (of) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 226.39 503.69 Tm (days.) Tj ET
+37.15 491.94 m 37.15 492.69 37.75 493.29 38.50 493.29 c 39.25 493.29 39.85 492.69 39.85 491.94 c 39.85 491.19 39.25 490.59 38.50 490.59 c 37.75 490.59 37.15 491.19 37.15 491.94 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 488.74 Tm (Fine-tuned) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 92.82 488.74 Tm (a) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 99.76 488.74 Tm (Donut) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 128.94 488.74 Tm (model) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 157.55 488.74 Tm (\(PyTorch,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 199.62 488.74 Tm (Hugging) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 237.12 488.74 Tm (Face) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 258.50 488.74 Tm (Transformers\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 317.85 488.74 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 332.02 488.74 Tm (invoice) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 363.95 488.74 Tm (extraction) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 406.42 488.74 Tm (across) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 433.91 488.74 Tm (10,000+) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 469.61 488.74 Tm (daily) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 493.23 488.74 Tm (PDFs) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 519.06 488.74 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 476.39 Tm (confidence) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 93.36 476.39 Tm (validation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 135.84 476.39 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 152.78 476.39 Tm (human-in-the-loop) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 230.26 476.39 Tm (fallback) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 264.96 476.39 Tm (\(50+) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 286.43 476.39 Tm (vendor) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 316.70 476.39 Tm (layouts\);) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 354.20 476.39 Tm (built) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 375.03 476.39 Tm (a) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 381.96 476.39 Tm (YOLO) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 413.91 476.39 Tm (+) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 422.11 476.39 Tm (OpenCV) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 462.40 476.39 Tm (logo-replacement) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 464.04 Tm (engine) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 76.15 464.04 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 90.32 464.04 Tm (DOCX/PPTX/PDF,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 171.21 464.04 Tm (lifting) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 198.16 464.04 Tm (processing) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 243.42 464.04 Tm (productivity) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 294.80 464.04 Tm (by) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 307.30 464.04 Tm (90%.) Tj ET
+37.15 452.29 m 37.15 453.04 37.75 453.64 38.50 453.64 c 39.25 453.64 39.85 453.04 39.85 452.29 c 39.85 451.54 39.25 450.94 38.50 450.94 c 37.75 450.94 37.15 451.54 37.15 452.29 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 449.09 Tm (Architected) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 96.14 449.09 Tm (a) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 103.07 449.09 Tm (React) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 128.34 449.09 Tm (+) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 136.48 449.09 Tm (FastAPI) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 171.76 449.09 Tm (report) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 201.29 449.09 Tm (automation) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 252.69 449.09 Tm (platform) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 292.96 449.09 Tm (cutting) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 323.23 449.09 Tm (report) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 349.61 449.09 Tm (turnaround) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 395.99 449.09 Tm (by) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 408.49 449.09 Tm (240x) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 430.99 449.09 Tm (\(8) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 441.82 449.09 Tm (hours) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 468.77 449.09 Tm (to) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 479.61 449.09 Tm (under) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 507.67 449.09 Tm (2) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 515.17 449.09 Tm (minutes\);) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 436.74 Tm (interview) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 87.26 436.74 Tm (panellist) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 123.64 436.74 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 137.80 436.74 Tm (GenAI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 167.52 436.74 Tm (Developer) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 211.66 436.74 Tm (hiring,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 240.55 436.74 Tm (mentor,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 273.47 436.74 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 290.41 436.74 Tm (led) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 305.12 436.74 Tm (a) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 312.06 436.74 Tm (coding-agent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 366.76 436.74 Tm (model) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 394.25 436.74 Tm (migration) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 435.63 436.74 Tm (through) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 469.24 436.74 Tm (cutover.) Tj ET
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 34.00 421.79 Tm (Software) Tj ET
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 77.68 421.79 Tm (Engineer) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 122.17 421.79 Tm () Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 124.86 421.79 Tm (|) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 129.70 421.79 Tm (MAQ) Tj ET
+BT /FR 10.80 Tf 0.00 Tc 1 0 0 1 157.47 421.79 Tm (Software) Tj ET
+BT /FB 10.50 Tf 0.00 Tc 1 0 0 1 472.03 421.79 Tm (Feb 2023 - Sep 2025) Tj ET
+BT /FI 10.00 Tf 0.00 Tc 1 0 0 1 34.00 408.29 Tm (Noida, India \(On-site\)) Tj ET
+BT /FI 9.50 Tf 0.00 Tc 1 0 0 1 364.19 408.29 Tm (Python, LangGraph, Semantic Kernel, Azure, Spark) Tj ET
+37.15 396.99 m 37.15 397.74 37.75 398.34 38.50 398.34 c 39.25 398.34 39.85 397.74 39.85 396.99 c 39.85 396.24 39.25 395.64 38.50 395.64 c 37.75 395.64 37.15 396.24 37.15 396.99 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 393.79 Tm (Architected) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 96.14 393.79 Tm (a) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 103.07 393.79 Tm (LangGraph) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 156.15 393.79 Tm (multi-agent) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 208.09 393.79 Tm (analytics) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 248.37 393.79 Tm (framework) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 298.63 393.79 Tm (\(SQL/DAX) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 347.80 393.79 Tm (generation,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 395.00 393.79 Tm (evaluation,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 441.65 393.79 Tm (metadata) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 480.23 393.79 Tm (enrichment,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 381.44 Tm (pruning\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 83.94 381.44 Tm (over) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 104.21 381.44 Tm (SQL) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 125.61 381.44 Tm (Lakehouse) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 171.42 381.44 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 188.36 381.44 Tm (Power) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 216.41 381.44 Tm (BI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 228.91 381.44 Tm (semantic) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 266.95 381.44 Tm (models,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 300.83 381.44 Tm (cutting) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 331.10 381.44 Tm (manual) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 363.03 381.44 Tm (query) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 388.30 381.44 Tm (time) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 408.57 381.44 Tm (by) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 421.07 381.44 Tm (45%) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 443.57 381.44 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 457.73 381.44 Tm (analytics) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 495.77 381.44 Tm (teams.) Tj ET
+37.15 369.69 m 37.15 370.44 37.75 371.04 38.50 371.04 c 39.25 371.04 39.85 370.44 39.85 369.69 c 39.85 368.94 39.25 368.34 38.50 368.34 c 37.75 368.34 37.15 368.94 37.15 369.69 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 366.49 Tm (Benchmarked) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 105.03 366.49 Tm (the) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 119.75 366.49 Tm (agent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 143.90 366.49 Tm (framework) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 190.27 366.49 Tm (against) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 221.09 366.49 Tm (Power) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 250.80 366.49 Tm (BI) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 263.86 366.49 Tm (Copilot) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 298.03 366.49 Tm (with) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 319.43 366.49 Tm (DeepEval) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 363.04 366.49 Tm (across) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 390.52 366.49 Tm (groundedness,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 450.51 366.49 Tm (accuracy) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 488.53 366.49 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 505.47 366.49 Tm (relevancy,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 354.14 Tm (outperforming) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 107.27 354.14 Tm (Copilot) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 139.77 354.14 Tm (by) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 152.27 354.14 Tm (+35%) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 180.47 354.14 Tm (groundedness) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 241.70 354.14 Tm (and) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 260.32 354.14 Tm (+41%) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 288.52 354.14 Tm (accuracy.) Tj ET
+37.15 342.39 m 37.15 343.14 37.75 343.74 38.50 343.74 c 39.25 343.74 39.85 343.14 39.85 342.39 c 39.85 341.64 39.25 341.04 38.50 341.04 c 37.75 341.04 37.15 341.64 37.15 342.39 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 339.19 Tm (Built) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 69.50 339.19 Tm (a) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 76.44 339.19 Tm (RAG) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 101.16 339.19 Tm (chatbot) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 135.89 339.19 Tm (serving) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 169.50 339.19 Tm (80K+) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 195.47 339.19 Tm (users) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 220.19 339.19 Tm (\(Python,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 256.86 339.19 Tm (FastAPI,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 294.65 339.19 Tm (vector) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 322.13 339.19 Tm (search\)) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 353.50 339.19 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 373.78 339.19 Tm (intent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 399.05 339.19 Tm (classification) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 454.30 339.19 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 471.23 339.19 Tm (prompt) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 502.62 339.19 Tm (optimisation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 326.84 Tm (achieving) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 88.37 326.84 Tm (95%+) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 116.57 326.84 Tm (Responsible) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 170.19 326.84 Tm (AI) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 183.80 326.84 Tm (compliance;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 237.96 326.84 Tm (engineered) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 284.32 326.84 Tm (Spark) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 310.15 326.84 Tm (cleaning/chunking/vectorising) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 433.71 326.84 Tm (pipelines) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 472.31 326.84 Tm (achieving) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 513.68 326.84 Tm (90%+) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 47.00 314.49 Tm (retrieval) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 85.96 314.49 Tm (accuracy.) Tj ET
+37.15 302.74 m 37.15 303.49 37.75 304.09 38.50 304.09 c 39.25 304.09 39.85 303.49 39.85 302.74 c 39.85 301.99 39.25 301.39 38.50 301.39 c 37.75 301.39 37.15 301.99 37.15 302.74 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 299.54 Tm (Shipped) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 82.28 299.54 Tm (Semantic) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 124.22 299.54 Tm (Kernel) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 156.15 299.54 Tm (agent) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 181.98 299.54 Tm (solutions;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 225.61 299.54 Tm (deployed) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 264.76 299.54 Tm (containerised) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 320.56 299.54 Tm (inference) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 360.25 299.54 Tm (with) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 380.53 299.54 Tm (Docker) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 414.13 299.54 Tm (across) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 443.11 299.54 Tm (a) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 450.61 299.54 Tm (6-region) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 488.47 299.54 Tm (high-availability) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 287.19 Tm (setup;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 73.38 287.19 Tm (persistent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 114.20 287.19 Tm (chat) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 133.36 287.19 Tm (history) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 163.63 287.19 Tm (with) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 183.91 287.19 Tm (real-time) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 222.50 287.19 Tm (cross-tab) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 261.09 287.19 Tm (sync.) Tj ET
+37.15 275.44 m 37.15 276.19 37.75 276.79 38.50 276.79 c 39.25 276.79 39.85 276.19 39.85 275.44 c 39.85 274.69 39.25 274.09 38.50 274.09 c 37.75 274.09 37.15 274.69 37.15 275.44 c f
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 272.24 Tm (Optimised) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 91.16 272.24 Tm (SQL) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 113.67 272.24 Tm (Server) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 144.48 272.24 Tm (databases) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 185.29 272.24 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 202.23 272.24 Tm (stored) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 229.17 272.24 Tm (procedures) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 275.54 272.24 Tm (for) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 289.70 272.24 Tm (data) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 308.85 272.24 Tm (integrity) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 345.23 272.24 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 362.17 272.24 Tm (performance,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 417.69 272.24 Tm (and) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 434.63 272.24 Tm (built) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 455.46 272.24 Tm (SSIS) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 478.54 272.24 Tm (ETL) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 501.05 272.24 Tm (pipelines) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 47.00 259.89 Tm (consolidating) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 103.38 259.89 Tm (data) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 122.53 259.89 Tm (across) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 150.02 259.89 Tm (sources;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 185.28 259.89 Tm (led) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 200.00 259.89 Tm (Angular/Syncfusion) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 283.04 259.89 Tm (accessibility) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 334.96 259.89 Tm (remediation) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 385.21 259.89 Tm (to) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 395.49 259.89 Tm (WCAG) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 428.55 259.89 Tm (2.1) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 443.55 259.89 Tm (AA) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 460.49 259.89 Tm (\(audit) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 486.32 259.89 Tm (score) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 509.91 259.89 Tm (54) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 522.41 259.89 Tm (to) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 532.69 259.89 Tm (92\).) Tj ET
+BT /FB 11.00 Tf 0.60 Tc 1 0 0 1 34.00 236.94 Tm (TECHNICAL SKILLS) Tj ET
+0.7 w 34 232.44 m 561.28 232.44 l S
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 219.94 Tm (Languages) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 219.94 Tm (Python,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 175.34 219.94 Tm (TypeScript,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 224.07 219.94 Tm (JavaScript,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 270.73 219.94 Tm (SQL,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 294.62 219.94 Tm (DAX) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 205.14 Tm (AI & Agents) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 205.14 Tm (AI) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 155.05 205.14 Tm (gateway) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 190.87 205.14 Tm (&) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 201.14 205.14 Tm (agent) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 225.30 205.14 Tm (harness,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 260.29 205.14 Tm (LLMOps,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 302.51 205.14 Tm (multi-provider) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 363.33 205.14 Tm (routing,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 397.21 205.14 Tm (LangGraph,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 447.75 205.14 Tm (LangChain,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 497.19 205.14 Tm (Semantic) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 192.34 Tm (Kernel,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 174.21 192.34 Tm (RAG,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 200.32 192.34 Tm (DeepEval,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 244.75 192.34 Tm (Milvus,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 278.08 192.34 Tm (Docling,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 315.30 192.34 Tm (embeddings) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 177.54 Tm (ML & Backend) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 177.54 Tm (PyTorch,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 180.74 177.54 Tm (Hugging) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 218.24 177.54 Tm (Face,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 242.12 177.54 Tm (Donut,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 272.12 177.54 Tm (YOLO,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 304.89 177.54 Tm (OpenCV,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 344.16 177.54 Tm (llama.cpp) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 385.80 177.54 Tm (\(GGUF\);) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 424.98 177.54 Tm (FastAPI,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 462.76 177.54 Tm (Docker,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 496.79 177.54 Tm (Redis,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 164.74 Tm (PostgreSQL,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 195.89 164.74 Tm (Spark) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 149.94 Tm (Frontend & Cloud) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 149.94 Tm (React,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 169.76 149.94 Tm (Next.js,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 203.37 149.94 Tm (Angular,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 240.74 149.94 Tm (Tailwind) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 278.64 149.94 Tm (CSS;) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 301.71 149.94 Tm (Azure,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 331.14 149.94 Tm (Entra) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 355.30 149.94 Tm (ID) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 368.36 149.94 Tm (SSO/SCIM,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 418.94 149.94 Tm (RBAC,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 451.18 149.94 Tm (Databricks,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 499.49 149.94 Tm (Snowflake,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 142.00 137.14 Tm (Fabric,) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 172.55 137.14 Tm (Power) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 200.60 137.14 Tm (BI) Tj ET
+BT /FB 11.00 Tf 0.60 Tc 1 0 0 1 34.00 114.34 Tm (CERTIFICATIONS) Tj ET
+0.7 w 34 109.84 m 561.28 109.84 l S
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 97.34 Tm (Microsoft Certified: Azure AI Engineer Associate) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 499.62 97.34 Tm (Valid into 2027) Tj ET
+BT /FB 10.00 Tf 0.00 Tc 1 0 0 1 34.00 82.34 Tm (Microsoft Certified: Azure Developer Associate) Tj ET
+BT /FR 10.00 Tf 0.00 Tc 1 0 0 1 499.62 82.34 Tm (Valid into 2027) Tj ET
+BT /FB 11.00 Tf 0.60 Tc 1 0 0 1 34.00 59.34 Tm (EDUCATION) Tj ET
+0.7 w 34 54.84 m 561.28 54.84 l S
+BT /FB 10.80 Tf 0.00 Tc 1 0 0 1 34.00 42.34 Tm (B.Tech, Information Technology) Tj ET
+BT /FB 10.50 Tf 0.00 Tc 1 0 0 1 472.60 42.34 Tm (Aug 2019 - Jul 2023) Tj ET
+BT /FI 10.00 Tf 0.00 Tc 1 0 0 1 34.00 28.84 Tm (International Institute of Information Technology, Bhubaneswar) Tj ET
+BT /FR 10.50 Tf 0.00 Tc 1 0 0 1 513.82 28.84 Tm (CGPA 7.72) Tj ET
 endstream
 endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Roman /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Italic /Encoding /WinAnsiEncoding >>
+endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [120 748 250 760] /Border [0 0 0] /A << /S /URI /URI (https://mayt-as.github.io/portfolio_v2/) >> >>
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-BoldItalic /Encoding /WinAnsiEncoding >>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [265 748 350 760] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mayt-as) >> >>
+<< /Type /Annot /Subtype /Link /Rect [125.40 756.39 248.16 769.39] /Border [0 0 0] /A << /S /URI /URI (https://mayt-as.github.io/portfolio_v2) >> >>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [365 748 485 760] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/satyampande) >> >>
+<< /Type /Annot /Subtype /Link /Rect [260.16 756.39 339.86 769.39] /Border [0 0 0] /A << /S /URI /URI (https://github.com/mayt-as) >> >>
 endobj
 11 0 obj
-<< /Title (Satyam Pandey - AI Forward Deployed Engineer) /Author (Satyam Pandey) /Subject (Resume) >>
+<< /Type /Annot /Subtype /Link /Rect [351.87 756.39 469.88 769.39] /Border [0 0 0] /A << /S /URI /URI (https://www.linkedin.com/in/satyampande) >> >>
 endobj
 xref
 0 12
@@ -113,16 +552,16 @@ xref
 0000000009 00000 n 
 0000000058 00000 n 
 0000000115 00000 n 
-0000000296 00000 n 
-0000000395 00000 n 
-0000000493 00000 n 
-0000000593 00000 n 
-0000008571 00000 n 
-0000008724 00000 n 
-0000008864 00000 n 
-0000009018 00000 n 
+0000000308 00000 n 
+0000034872 00000 n 
+0000034971 00000 n 
+0000035069 00000 n 
+0000035169 00000 n 
+0000035273 00000 n 
+0000035437 00000 n 
+0000035590 00000 n 
 trailer
-<< /Size 12 /Root 1 0 R /Info 11 0 R >>
+<< /Size 12 /Root 1 0 R >>
 startxref
-9136
+35756
 %%EOF
