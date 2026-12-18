@@ -18,15 +18,20 @@ export default function About({ section }: SectionProps<'about'>) {
           <div className="flex flex-1 flex-col justify-between gap-5">
             {paragraphs.map((p, i) => (
               <Reveal key={p}>
-                <p className={i === 0 ? 'text-lg leading-relaxed text-ink' : 'leading-relaxed text-muted'}>
+                <div className="grid grid-cols-[2.25rem_1fr]">
                   <span
                     aria-hidden="true"
-                    className="mr-3 inline-flex h-6 w-6 translate-y-1 items-center justify-center rounded-full border border-ink font-mono text-[0.65rem] text-ink"
+                    className={
+                      'flex h-6 w-6 items-center justify-center rounded-full border border-ink font-mono text-[0.65rem] text-ink ' +
+                      (i === 0 ? 'mt-1' : 'mt-0.5')
+                    }
                   >
                     {i + 1}
                   </span>
-                  {p}
-                </p>
+                  <p className={i === 0 ? 'text-lg leading-relaxed text-ink' : 'leading-relaxed text-muted'}>
+                    {p}
+                  </p>
+                </div>
               </Reveal>
             ))}
           </div>

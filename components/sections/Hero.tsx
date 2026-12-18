@@ -112,7 +112,7 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </div>
             </Reveal>
 
-            <Reveal delay={0.29} className="mt-8 hidden lg:block">
+            <Reveal delay={0.29} className="mt-auto hidden pt-8 lg:block">
               <div className="dimension-line max-w-md" aria-hidden="true" />
               <p className="mt-3 border-l-2 border-accent pl-4 font-mono text-xs leading-relaxed text-muted">
                 GENERAL NOTES: 1. ALL SYSTEMS SHOWN ARE IN PRODUCTION UNLESS MARKED
@@ -120,43 +120,10 @@ export default function Hero({ section }: SectionProps<'hero'>) {
               </p>
             </Reveal>
 
-            <Reveal delay={0.3} className="mt-auto hidden pt-10 lg:block">
-              <nav aria-label="Sheet index" className="border-t-2 border-ink">
-                <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
-                  <span>Index of sheets</span>
-                  <span className="text-accent">Continue below ↓</span>
-                </p>
-                <ul className="mt-3 grid grid-cols-4 divide-x divide-border border-y border-border">
-                  {[
-                    ['01', 'Overview', '#about'],
-                    ['02', 'Dossiers', '#work'],
-                    ['03', 'Service log', '#experience'],
-                    ['04', 'Toolkit', '#skills'],
-                  ].map(([no, label, href]) => (
-                    <li key={href}>
-                      <a
-                        href={href}
-                        className="block px-3 py-3 transition-colors hover:bg-surface"
-                      >
-                        <span className="font-mono text-[0.65rem] tracking-[0.2em] text-accent">
-                          {no}
-                        </span>
-                        <span className="mt-1 block font-mono text-xs uppercase tracking-wide text-ink">
-                          {label}
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-                <p className="pt-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
-                  Deployment status — in production · Pune, hybrid · Rev. Dec 2026 △
-                </p>
-              </nav>
-            </Reveal>
           </div>
 
           <Reveal delay={0.15} className="h-full">
-            <div className="space-y-6">
+            <div className="flex h-full flex-col gap-6">
               {site.photo && (
                 <figure className="border-2 border-ink bg-surface">
                   <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
@@ -198,18 +165,18 @@ export default function Hero({ section }: SectionProps<'hero'>) {
                 </figure>
               )}
 
-              <aside className="border-2 border-ink bg-surface">
+              <aside className="flex flex-1 flex-col border-2 border-ink bg-surface">
               <div className="flex items-center justify-between border-b-2 border-ink px-5 py-3">
                 <h2 className="font-mono text-xs uppercase tracking-[0.25em]">Spec sheet</h2>
                 <p className="font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
                   Rev. Dec 2026
                 </p>
               </div>
-              <dl>
+              <dl className="flex flex-1 flex-col">
                 {spec.map(([label, value]) => (
                   <div
                     key={label}
-                    className="grid grid-cols-[7.5rem_1fr] gap-3 border-b border-border px-5 py-3 last:border-b-0"
+                    className="grid flex-1 grid-cols-[7.5rem_1fr] items-center gap-3 border-b border-border px-5 py-3 last:border-b-0"
                   >
                     <dt className="font-mono text-[0.65rem] uppercase tracking-[0.18em] text-muted">
                       {label}
@@ -226,6 +193,40 @@ export default function Hero({ section }: SectionProps<'hero'>) {
             </div>
           </Reveal>
         </div>
+
+                <Reveal delay={0.3} className="mt-12">
+                  <nav aria-label="Sheet index" className="border-t-2 border-ink">
+                    <p className="flex items-center justify-between pt-3 font-mono text-[0.65rem] uppercase tracking-[0.2em] text-muted">
+                      <span>Index of sheets</span>
+                      <span className="text-accent">Continue below ↓</span>
+                    </p>
+                    <ul className="mt-3 grid grid-cols-4 divide-x divide-border border-y border-border">
+                      {[
+                        ['01', 'Overview', '#about'],
+                        ['02', 'Dossiers', '#work'],
+                        ['03', 'Service log', '#experience'],
+                        ['04', 'Toolkit', '#skills'],
+                      ].map(([no, label, href]) => (
+                        <li key={href}>
+                          <a
+                            href={href}
+                            className="block px-3 py-3 transition-colors hover:bg-surface"
+                          >
+                            <span className="font-mono text-[0.65rem] tracking-[0.2em] text-accent">
+                              {no}
+                            </span>
+                            <span className="mt-1 block font-mono text-xs uppercase tracking-wide text-ink">
+                              {label}
+                            </span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                    <p className="pt-3 font-mono text-[0.65rem] uppercase leading-relaxed tracking-[0.18em] text-muted">
+                      Deployment status — in production · Pune, hybrid · Rev. Dec 2026 △
+                    </p>
+                  </nav>
+                </Reveal>
       </div>
     </section>
   );
