@@ -34,11 +34,6 @@ jobs:
 
       - name: Build static export
         run: npm run build
-        env:
-          # This repo is served from https://mayt-as.github.io/portfolio_v2 — a
-          # project page, not a user/org page — so every asset and route needs
-          # this prefix. Drop this line entirely if the site ever moves to a
-          # custom domain or a *.github.io root (user/org page) deployment.
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
