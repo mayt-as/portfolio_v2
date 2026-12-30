@@ -39,7 +39,6 @@ jobs:
           # project page, not a user/org page — so every asset and route needs
           # this prefix. Drop this line entirely if the site ever moves to a
           # custom domain or a *.github.io root (user/org page) deployment.
-          NEXT_PUBLIC_BASE_PATH: /portfolio_v2
 
       - name: Setup Pages
         uses: actions/configure-pages@v5

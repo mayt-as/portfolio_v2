@@ -11,7 +11,7 @@ export const site: SiteConfig = {
     'I build AI systems that survive production — an enterprise AI gateway and agent harness, retrieval platforms and the backends that hold them together.',
   location: 'Pune, Maharashtra, India',
   email: 'satyampandey684@gmail.com',
-  url: 'https://mayt-as.github.io/portfolio_v2',
+  url: 'https://satyampandey.dev',
   careerStartDate: '2023-02-14',
 
   avatar: '/satyam_avatar.png',
