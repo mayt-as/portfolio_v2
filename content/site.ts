@@ -10,7 +10,7 @@ export const site: SiteConfig = {
   tagline:
     'I build AI systems that survive production — an enterprise AI gateway and agent harness, retrieval platforms and the backends that hold them together.',
   location: 'Pune, Maharashtra, India',
-  email: 'satyampandey684@gmail.com',
+  email: 'hello@satyampandey.dev',
   url: 'https://satyampandey.dev',
   careerStartDate: '2023-02-14',
 
@@ -22,7 +22,7 @@ export const site: SiteConfig = {
     { label: 'GitHub', href: 'https://www.github.com/mayt-as', icon: 'Github' },
     { label: 'LinkedIn', href: 'https://www.linkedin.com/in/satyampande', icon: 'Linkedin' },
     { label: 'LeetCode', href: 'https://www.leetcode.com/u/satyampande', icon: 'Code2' },
-    { label: 'Email', href: 'mailto:satyampandey684@gmail.com', icon: 'Mail' },
+    { label: 'Email', href: 'mailto:hello@satyampandey.dev', icon: 'Mail' },
   ],
 
   keywords: [
